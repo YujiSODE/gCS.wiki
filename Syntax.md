@@ -32,7 +32,7 @@ Variables to be used are declared here.
   - `width`: width of scale bar in pixels
   - `height`: height of scale bar in pixels  
 
-- `variable varName {standardWidth color|filePath};`  
+- `variable stratumName {standardWidth color|filePath};`  
   a information of a stratum.  
   - `varName`: name of a stratum
   - `standardWidth`: standard width of this stratum in columnar section in pixels
@@ -42,8 +42,8 @@ Variables to be used are declared here.
 All descriptions in this block must be escaped with `#`.  
 A columnar section is described using declared names of strata between `@VAR`.  
 Every stratum in this columnar section is described with following syntax  
-`#stratum name: dy ?dx1 dx2?:text??;`  
-and it indicates no data over given thickness when `stratum name` is `---`.  
+`#stratumName: dy ?dx1 dx2?:text??;`  
+and it indicates no data over given thickness when `stratumName` is `---`.  
 
 ## 3. Block: `@TXT`
 All descriptions in this block must be escaped with `#`.  
