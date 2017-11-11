@@ -16,11 +16,12 @@ Tcl variables in namespace `::gCS` are declared in this block.
 Title, size of figure, names of strata etc. are declared here.  
 
 - `variable _SIZE {width height};`  
-  size of a canvas element in generated HTML file
+  size of a canvas element in generated HTML file.
   - `width`: width of canvas element in pixels
   - `height`: height of canvas element in pixels  
 
-- `variable _FONT {CSS font value};`
+- `variable _FONT {CSS font value};`  
+  font value described in CSS font value.  
 
 ## 2. Block: `@FIG`
 All descriptions in this block must be escaped with `#`.  
