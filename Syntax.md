@@ -23,7 +23,7 @@ Variables to be used are declared here.
 - `variable _FONT {CSS_font_value};`  
   font value described in CSS font value.  
 
-- `variable; _TITLE {title_text};`  
+- `variable _TITLE {title_text};`  
   a title name of using data.  
 
 - `variable _SCALE {scaleLabel width height};`  
@@ -41,6 +41,10 @@ Variables to be used are declared here.
 ## 2. Block: `@FIG`
 All descriptions in this block must be escaped with `#`.  
 A columnar section is described using declared names of strata between `@VAR`.  
+Every stratum in this columnar section is described with following syntax  
+`#stratum name: dy ?dx1 dx2?:text??;`  
+and  
+it indicates no data over given thickness when `stratum name` is `---`.  
 
 ## 3. Block: `@TXT`
 All descriptions in this block must be escaped with `#`.  
