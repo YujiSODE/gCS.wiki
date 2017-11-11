@@ -13,7 +13,7 @@ All descriptions should be put between relating blocks. These blocks must be esc
 
 ## 1. Block: `@VAR`
 Tcl variables in namespace `::gCS` are declared in this block.  
-Title, size of figure, names of strata etc. are declared here.  
+Variables to be used are declared here.  
 
 - `variable _SIZE {width height};`  
   size of a canvas element in generated HTML file.
@@ -25,6 +25,12 @@ Title, size of figure, names of strata etc. are declared here.
 
 - `variable; _TITLE {title_text};`  
   a title name of using data.  
+
+- `variable _SCALE {scaleLabel width height};`  
+  scale bar values.  
+  - `scaleLabel`: a label of scale bar
+  - `width`: width of scale bar in pixels
+  - `height`: height of scale bar in pixels  
 
 ## 2. Block: `@FIG`
 All descriptions in this block must be escaped with `#`.  
