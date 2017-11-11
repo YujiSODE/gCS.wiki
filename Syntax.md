@@ -2,7 +2,7 @@ Source code of geological columnar section consits of three blocks: `@VAR`, `@FI
 All descriptions should be put between relating blocks. These blocks must be escaped with `#`  
 as follows:
 
-    #@VAR
+    #@VAR 
     ...
     #@VAR
     #@FIG
@@ -12,7 +12,7 @@ as follows:
     #...
     #TXT
 
-## 1. Block: `@VAR`
+## 1. Block `@VAR`
 Tcl variables in namespace `::gCS` are declared in this block.  
 Variables to be used are declared here.  
 
@@ -39,13 +39,13 @@ Variables to be used are declared here.
   - `standardWidth`: standard width of this stratum in columnar section in pixels
   - `color|filePath`: `CSS <color>` value or image file for texture of this stratum in columnar section  
 
-## 2. Block: `@FIG`
+## 2. Block `@FIG`
 All descriptions in this block must be escaped with `#`.  
 A columnar section is described using declared names of strata between `@VAR`.
 
 Every stratum in this columnar section is described with following syntax  
 `#stratumName:dy ?dx1 dx2?:text??;`  
-and it indicates no data over given thickness `dy` when `stratumName` is not a declared value in block: `@VAR`  
+and it indicates no data over given thickness `dy` when `stratumName` is not a declared value in block `@VAR`  
 such as `---`.
 
 Syntax for a stratum consits of three elements: `name`, `values` and `text`.    
@@ -55,6 +55,16 @@ They must be separated with `:` and end with `;`.
   they are positive numbers separated with white space. `dx1` and `dx2` can be 0.
 - element `text`: `text` in the above syntax; it is an optional description.
 
-## 3. Block: `@TXT`
+`dy`, `dx1` and `dx2` in a stratum is shown using `x0` and `y0` for initial values as follows:
+
+    (x0,y0)
+    +-------+ (x0+stdX+dx2,y0)
+    |        \
+    +---------+ (x0+stdX+dx1,y0+dy)
+    (x0,y0+dy)
+
+while `stdX` is a value declared as `standardWidth` in block `@VAR`
+
+## 3. Block `@TXT`
 All descriptions in this block must be escaped with `#`.  
 All descriptions in this block are regarded as additional information.  
