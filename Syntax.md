@@ -32,6 +32,12 @@ Variables to be used are declared here.
   - `width`: width of scale bar in pixels
   - `height`: height of scale bar in pixels  
 
+- `variable varName {standardWidth color|filePath};`  
+  a information of a stratum.  
+  - `varName`: name of a stratum
+  - `standardWidth`: standard width of this stratum in columnar section in pixels
+  - `color|filePath`: `CSS <color>` value or image file for texture of this stratum in columnar section  
+
 ## 2. Block: `@FIG`
 All descriptions in this block must be escaped with `#`.  
 A columnar section is described using declared names of strata between `@VAR`.  
