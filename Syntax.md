@@ -43,11 +43,13 @@ Variables to be used are declared here.
 All descriptions in this block must be escaped with `#`.  
 A columnar section is described using declared names of strata between `@VAR`.  
 Every stratum in this columnar section is described with following syntax  
-`#stratumName: dy ?dx1 dx2?:text??;`  
-and it indicates no data over given thickness when `stratumName` is `---`.
-
+`#stratumName:dy ?dx1 dx2?:text??;`  
+and it indicates no data over given thickness `dy` when `stratumName` is not a declared value in block: `@VAR`  
+such as `---`.  
 Syntax for a stratum consits of three elements: `name`, `values` and `text`.  
 They must be separated with `:` and end with `;`.
+- element `name`: `stratumName` in the above syntax.
+- element `values`: `dy`, `dx1` and `dx2` in the above syntax; they are separated with white space
 
 ## 3. Block: `@TXT`
 All descriptions in this block must be escaped with `#`.  
