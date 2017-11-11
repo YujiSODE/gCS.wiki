@@ -20,8 +20,11 @@ Title, size of figure, names of strata etc. are declared here.
   - `width`: width of canvas element in pixels
   - `height`: height of canvas element in pixels  
 
-- `variable _FONT {CSS font value};`  
+- `variable _FONT {CSS_font_value};`  
   font value described in CSS font value.  
+
+- `variable; _TITLE {title_text};`  
+  a title name of using data.  
 
 ## 2. Block: `@FIG`
 All descriptions in this block must be escaped with `#`.  
