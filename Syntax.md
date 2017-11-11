@@ -49,7 +49,9 @@ such as `---`.
 Syntax for a stratum consits of three elements: `name`, `values` and `text`.  
 They must be separated with `:` and end with `;`.
 - element `name`: `stratumName` in the above syntax.
-- element `values`: `dy`, `dx1` and `dx2` in the above syntax; they are separated with white space
+- element `values`: `dy`, `dx1` and `dx2` in the above syntax;  
+  they are positive numbers separated with white space. `dx1` and `dx2` can be 0.
+- element `text`: `text` in the above syntax; it is an optional description.
 
 ## 3. Block: `@TXT`
 All descriptions in this block must be escaped with `#`.  
