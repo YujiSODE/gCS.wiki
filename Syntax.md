@@ -1,5 +1,6 @@
 Source code of geological columnar section consits of three blocks: `@VAR`, `@FIG` and `@TXT`.  
-All descriptions should be put between relating blocks. These blocks must be escaped with `#` as follows:
+All descriptions should be put between relating blocks. These blocks must be escaped with `#`  
+as follows:
 
     #@VAR
     ...
