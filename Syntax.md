@@ -50,7 +50,7 @@ such as `---`.
 
 Syntax for a stratum consits of three elements: `name`, `values` and `text`.    
 They must be separated with `:` and end with `;`.
-- element `name`: `stratumName` in the above syntax.
+- element `name`: `stratumName` in the above syntax; it may be a declared value in block `@VAR`.
 - element `values`: `dy`, `dx1` and `dx2` in the above syntax;  
   they are positive numbers separated with white space. `dx1` and `dx2` can be 0.
 - element `text`: `text` in the above syntax; it is an optional description.
@@ -63,7 +63,7 @@ They must be separated with `:` and end with `;`.
     +---------+ (x0+stdX+dx1,y0+dy)
     (x0,y0+dy)
 
-while `stdX` is a value declared as `standardWidth` in block `@VAR`
+while `stdX` is a value declared as `standardWidth` of `stratumName` in block `@VAR`
 
 ## 3. Block `@TXT`
 All descriptions in this block must be escaped with `#`.  
