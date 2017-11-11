@@ -34,7 +34,7 @@ Variables to be used are declared here.
 
 - `variable stratumName {standardWidth color|filePath};`  
   a information of a stratum.  
-  - `varName`: name of a stratum
+  - `stratumName`: name of a stratum
   - `standardWidth`: standard width of this stratum in columnar section in pixels
   - `color|filePath`: `CSS <color>` value or image file for texture of this stratum in columnar section  
 
