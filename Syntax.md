@@ -45,7 +45,8 @@ Every stratum in this columnar section is described with following syntax
 `#stratumName: dy ?dx1 dx2?:text??;`  
 and it indicates no data over given thickness when `stratumName` is `---`.
 
-Syntax for a stratum consits of three parts: `name`, `values` and `text`.
+Syntax for a stratum consits of three elements: `name`, `values` and `text`.  
+They must be separated with `:` and end with `;`.
 
 ## 3. Block: `@TXT`
 All descriptions in this block must be escaped with `#`.  
