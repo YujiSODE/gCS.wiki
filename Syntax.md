@@ -14,7 +14,7 @@ as follows:
 
 ## 1. Block `@VAR`
 Tcl variables in namespace `::gCS` are declared in this block.  
-Variables to be used are declared here.  
+Variables to be used are declared in a format of `variable variableName {value0 value1 ...}`.  
 
 - `variable _SIZE {width height};`  
   size of a canvas element in generated HTML file.
