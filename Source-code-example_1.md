@@ -1,7 +1,7 @@
 source code examples for geological columnar section
-## 1. Simple columnar section
-[code sample](https://gist.github.com/YujiSODE/6b3f104dbf85266743a66254cefff406)
-```
+## Simple columnar section
+code sample on [Gist](https://gist.github.com/YujiSODE/6b3f104dbf85266743a66254cefff406)
+```Tcl
 #gCS_sampleColor.tcl
 #@VAR
 namespace eval ::gCS {
