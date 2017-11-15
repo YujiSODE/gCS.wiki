@@ -50,5 +50,5 @@ namespace eval ::gCS {
 #@TXT
 ```
 ## Result
-![result4_1]()
-![result4_2]()
+![result4_columnarsection](https://user-images.githubusercontent.com/19919184/32685174-69cd617e-c6cf-11e7-9da8-00d7f6b2bdfa.png)
+![result4_2](https://user-images.githubusercontent.com/19919184/32685186-ae13596a-c6cf-11e7-8a5d-763d065d96e8.png)
